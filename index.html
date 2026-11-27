@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لیست انتظار | فین‌تک پرو</title>
+  <style>
+    :root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#888;}
+    @media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#0a0a0a;--muted:#555;}}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7;}
+    .container{max-width:600px;margin:0 auto;padding:4rem 1.5rem;text-align:center;}
+    h1{font-size:2.2rem;font-weight:300;margin-bottom:1rem;}
+    form{margin-top:2rem;display:flex;flex-direction:column;gap:1rem;}
+    input{padding:0.8rem;border:1px solid var(--muted);background:transparent;color:var(--fg);border-radius:4px;font-size:1rem;}
+    button{padding:0.9rem;background:var(--fg);color:var(--bg);border:none;border-radius:4px;font-size:1rem;cursor:pointer;}
+    footer{margin-top:3rem;color:var(--muted);font-size:0.9rem;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>فین‌تک پرو</h1>
+    <p>اپلیکیشن مدیریت مالی شخصی با هوش مصنوعی. هنوز در حال توسعه.</p>
+    <p style="color:var(--muted);margin-top:0.5rem;">به لیست انتظار بپیوندید تا اولین باشید.</p>
+    <form action="mailto:waitlist@fintechpro.example" method="get">
+      <input type="email" name="email" placeholder="ایمیل شما" required>
+      <button type="submit">عضویت در لیست انتظار</button>
+    </form>
+    <footer>ساخته‌شده با One-Page Studio · ۶ آذر ۱۴۰۵</footer>
+  </div>
+</body>
+</html>
